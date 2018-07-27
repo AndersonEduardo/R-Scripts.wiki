@@ -1,1 +1,1 @@
-Welcome to my R cookbook!
+Welcome to my personal R cookbook (in Ubuntu!)!
