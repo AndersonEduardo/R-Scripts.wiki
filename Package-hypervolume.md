@@ -1,4 +1,4 @@
-# Issue with rgl installation in Ubuntu
+## Issue with rgl installation in Ubuntu
 
 The package hypervolume returns:
 
