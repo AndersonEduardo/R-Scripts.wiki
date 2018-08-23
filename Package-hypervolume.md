@@ -1,6 +1,6 @@
 # Issue with rgl installation in Ubuntu
 
-The package hypervolume retursn:
+The package hypervolume returns:
 
 `ERROR: compilation failed for package ‘rgl’`
 
