@@ -22,8 +22,8 @@ Execute: `sudo apt-get install libgdal1-dev libproj-dev libgdal-dev`
 
 ## Install package in R
 
-`install.packages("rJava")`
-`install.packages("rgdal")`
+In R, execute: `install.packages("rJava")`
+and/or: `install.packages("rgdal")`
 
 Done!
 
