@@ -12,15 +12,18 @@ Write in Terminal: `sudo apt-get install default-jdk`
 
 Run in Terminal: `sudo R CMD javareconf`
 
-## Install RJava and Rgdal
+## Add ppa
 
-Execute: `sudo apt-get install r-cran-rjava`
+Add `ppa` for spatial tools in Ubuntu. Execute: `sudo add-apt-repository ppa:ubuntugis/ppa && sudo apt-get update`
 
-Then: `sudo apt-get install libgdal1-dev libproj-dev`
+## Install necessary packages
+
+Execute: `sudo apt-get install libgdal1-dev libproj-dev libgdal-dev`
 
 ## Install package in R
 
 `install.packages("rJava")`
+`install.packages("rgdal")`
 
 Done!
 
